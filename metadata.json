@@ -1,0 +1,6 @@
+{
+  "name": "PopMagic",
+  "description": "당신의 하루를 달콤하게 만드는 팝매직!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
